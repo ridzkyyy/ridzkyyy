@@ -1,172 +1,59 @@
-[![A mining truck, then the devices behind each project with its headline](assets/banner.gif)](https://ridzky-portfolio.vercel.app)
+<a href="https://ridzky-portfolio.vercel.app"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/banner-still-p.webp" width="100%"><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp" width="100%"><source media="(max-width: 1011px)" srcset="assets/banner-p.webp" width="100%"><img src="assets/banner.webp" width="100%" alt="Hi, I am Ridzky. I make apps for farms, kitchens, weddings, offices and trucks."></picture></a>
 
-# Hi, I'm Ridzky
+# Ridzky Guntur
 
-I build the systems that keep mine trucks and road fleets on the map: GPS tracking, dashcams and driver fatigue alarms. I am a technical project manager at [Lacak.io](https://www.lacak.io) and I still write code.
+I am a technical project manager in Jakarta, and I write code too. I meet the client, draw the screens, test the devices, write the code, then look after it once it is in use.
 
-**[See my work](https://ridzky-portfolio.vercel.app)** · [LinkedIn](https://id.linkedin.com/in/ridzky-guntur-nuriawan-10346a1bb) · [Email](mailto:ridzkyguntur12@gmail.com)
+I also train the AI models that check drowsiness alarms from cab cameras. [See what each version did better](https://ridzky-portfolio.vercel.app/#ai).
 
-## Highlights
+**[Portfolio](https://ridzky-portfolio.vercel.app)** · [LinkedIn](https://id.linkedin.com/in/ridzky-guntur-nuriawan-10346a1bb) · [Email](mailto:ridzkyguntur12@gmail.com)
 
-Most of this code is private. Each picture opens the story behind the number.
+## Projects I have worked on
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#/case/fleet"><img src="assets/projects/fleet.webp" alt="A dispatcher map, a GPS tracker and a mining truck"></a><br>
-      <b><a href="https://ridzky-portfolio.vercel.app/#/case/fleet">19,000 trackers, no rented platform</a></b><br>
-      Fleet tracking platform. It saves about $19k a month in device licences.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#/case/pipeline"><img src="assets/projects/pipeline.webp" alt="A tracker sending the same data to two servers"></a><br>
-      <b><a href="https://ridzky-portfolio.vercel.app/#/case/pipeline">226 of 226 test sessions match</a></b><br>
-      Tracker pipeline rebuild. I rewrote the device relay from Python to Rust. The new decoder runs next to the old one while we compare them.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#/case/hub"><img src="assets/projects/hub.webp" alt="Four different trackers around one hub"></a><br>
-      <b><a href="https://ridzky-portfolio.vercel.app/#/case/hub">73 protocols in, one format out</a></b><br>
-      Telematics hub. It replaced a hosted hub that cost about Rp18 million a month.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#/case/video"><img src="assets/projects/video.webp" alt="A dashcam in front of four camera feeds"></a><br>
-      <b><a href="https://ridzky-portfolio.vercel.app/#/case/video">3 camera platforms became one</a></b><br>
-      Dashcam platform. Live video, alarms and evidence for every brand on one screen.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#/case/registry"><img src="assets/projects/registry.webp" alt="A device record on a phone, with its tracker and SIM cards"></a><br>
-      <b><a href="https://ridzky-portfolio.vercel.app/#/case/registry">5 teams, one page per device</a></b><br>
-      Device registry. It took over from five sets of spreadsheets.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#/case/rekap"><img src="assets/projects/rekap.webp" alt="The rekapmbg.id website on a laptop beside a school meal"></a><br>
-      <b><a href="https://ridzky-portfolio.vercel.app/#/case/rekap">1 person designed, built and sold it</a></b><br>
-      <a href="https://rekapmbg.id">rekapmbg.id</a> runs kitchens for Indonesia's free school meal program.
-    </td>
-  </tr>
-</table>
+Some I did alone, some with a team. The code of most of them is private, so here are the real screens. Company data is blurred or replaced with samples. Press a picture to read more.
 
-Savings are estimates from licence prices and fleet size. The screens in the pictures show made-up data.
+<p><a href="https://ridzky-portfolio.vercel.app/#/case/erp"><picture><source media="(max-width: 1011px)" srcset="assets/cards/erp-p.webp" width="100%"><img src="assets/cards/erp.webp" width="50%" alt="Office ERP. Sales, schedules, warehouse, billing and staff matters in one system."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#/case/fleet"><picture><source media="(max-width: 1011px)" srcset="assets/cards/fleet-p.webp" width="100%"><img src="assets/cards/fleet.webp" width="50%" alt="Fleet tracking. One truck over 24 hours: its route, its stops and everything that happened on the road. The system holds more than 20,000 devices."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#ai"><picture><source media="(max-width: 1011px)" srcset="assets/cards/fatigue-p.webp" width="100%"><img src="assets/cards/fatigue.webp" width="50%" alt="Drowsiness checker. Checks the clip behind every drowsiness alarm and holds back the wrong ones."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#/case/rekap"><picture><source media="(max-width: 1011px)" srcset="assets/cards/rekap-p.webp" width="100%"><img src="assets/cards/rekap.webp" width="50%" alt="rekapmbg.id. Helps school meal kitchens with menus, shopping, cooking, delivery and financial reports."></picture></a
+></p>
 
-## Open source you can try now
+<p><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/harvest-p.webp" width="50%"><img src="assets/cards/harvest.webp" width="33.33%" alt="Palm oil farm app. Shows which blocks are harvested, which fruit still waits and which truck is nearest. The foreman can keep recording without a signal."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#/case/video"><picture><source media="(max-width: 1011px)" srcset="assets/cards/video-p.webp" width="50%"><img src="assets/cards/video.webp" width="33.33%" alt="Vehicle cameras. Cameras from many vehicles on one screen, both the road and the cab."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/bot-p.webp" width="50%"><img src="assets/cards/bot.webp" width="33.33%" alt="WhatsApp bot for the ERP. Technicians send a report on WhatsApp. The bot reads it, asks for what is missing and fills in the ERP. People check the doubtful reports on this screen."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/wedding-p.webp" width="50%"><img src="assets/cards/wedding.webp" width="33.33%" alt="Wedding invitation. Every guest gets a link and a QR code. The code is scanned at the entrance and the guest is marked as present. There is a photo booth too."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#/case/hub"><picture><source media="(max-width: 1011px)" srcset="assets/cards/hub-p.webp" width="50%"><img src="assets/cards/hub.webp" width="33.33%" alt="GPS device hub. Reads 73 data formats from GPS devices and turns them into one."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/office-p.webp" width="50%"><img src="assets/cards/office.webp" width="33.33%" alt="Government office archive. Incoming letters, outgoing letters and the office inventory, all easy to search."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/safety-p.webp" width="50%"><img src="assets/cards/safety.webp" width="33.33%" alt="Alarm review. Staff watch the alarm clip, mark it as right or wrong, and call the driver if needed."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/control-p.webp" width="50%"><img src="assets/cards/control.webp" width="33.33%" alt="3D mine map. Trucks move over the real shape of the land. Made for large screens in a control room."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/payload-p.webp" width="50%"><img src="assets/cards/payload.webp" width="33.33%" alt="Load scale. A tablet in the truck cab reads four sensors to weigh the load. It keeps working without a signal."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/console-p.webp" width="50%"><img src="assets/cards/console.webp" width="33.33%" alt="Camera screen. Four vehicle cameras, the speed and the engine status on one screen. Works on phones and tablets."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/idle-p.webp" width="50%"><img src="assets/cards/idle.webp" width="33.33%" alt="Map of waiting trucks. Shows where trucks wait with the engine running, and for how long."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#/case/pipeline"><picture><source media="(max-width: 1011px)" srcset="assets/cards/pipeline-p.webp" width="50%"><img src="assets/cards/pipeline.webp" width="33.33%" alt="New GPS data receiver. GPS devices delete their data once the server answers. This system answers only after the data is stored."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/haul-p.webp" width="50%"><img src="assets/cards/haul.webp" width="33.33%" alt="Truck haul log. Every haul on a timeline, with its route and the average load."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/support-p.webp" width="50%"><img src="assets/cards/support.webp" width="33.33%" alt="Support vehicles. A map and trip replay for the support vehicles of a mine."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/alarm-p.webp" width="50%"><img src="assets/cards/alarm.webp" width="33.33%" alt="Alarm sender. Sends alarms to the mine owner and tries the failed ones again until they are stored."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/trips-p.webp" width="50%"><img src="assets/cards/trips.webp" width="33.33%" alt="Trip calculator. Turns GPS points into trips and stops."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/canbus-p.webp" width="50%"><img src="assets/cards/canbus.webp" width="33.33%" alt="Engine data reader. Reads engine speed, temperature and fuel straight from the data cable of a vehicle."></picture></a
+><a href="https://ridzky-portfolio.vercel.app/#work"><picture><source media="(max-width: 1011px)" srcset="assets/cards/bridges-p.webp" width="50%"><img src="assets/cards/bridges.webp" width="33.33%" alt="Data relays. Small services that carry data between devices, databases and partner systems."></picture></a
+></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://mcp-lab.vercel.app"><img src="assets/projects/mcp-lab.webp" alt="MCP Lab running a tool on a laptop"></a><br>
-      <b>MCP Lab</b><br>
-      Postman for MCP servers. Connect one, pick a tool, fill in the form and run it in the browser.<br>
-      <a href="https://mcp-lab.vercel.app">Open it</a> · <a href="https://github.com/ridzkyyy/mcp-lab">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://fleet-mcp.vercel.app"><img src="assets/projects/fleet-mcp.webp" alt="A phone chat that answers where a truck is"></a><br>
-      <b>fleet-mcp</b><br>
-      Lets an AI agent ask where the trucks are. It comes with a simulated fleet, so you can try it right away.<br>
-      <a href="https://fleet-mcp.vercel.app">Open it</a> · <a href="https://github.com/ridzkyyy/fleet-mcp">Code</a>
-    </td>
-  </tr>
-</table>
+## Open source, try it now
 
-## More things I built
+<p><a href="https://mcp-lab.vercel.app"><picture><source media="(max-width: 1011px)" srcset="assets/cards/mcp-lab-p.webp" width="100%"><img src="assets/cards/mcp-lab.webp" width="50%" alt="MCP Lab. MCP is the way an AI assistant uses other apps, for example to look up the weather. This page lets you try that without writing code."></picture></a
+><a href="https://fleet-mcp.vercel.app"><picture><source media="(max-width: 1011px)" srcset="assets/cards/fleet-mcp-p.webp" width="100%"><img src="assets/cards/fleet-mcp.webp" width="50%" alt="fleet-mcp. Lets an AI assistant answer where a truck is. Comes with a simulated fleet to try."></picture></a
+></p>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/fatigue.webp" alt="Driver fatigue check"></a><br>
-      <b>Driver fatigue check</b><br>
-      Looks at the dashcam clip behind each fatigue alarm and marks the false ones, so operators can deal with the real ones.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/safety.webp" alt="Mine safety console"></a><br>
-      <b>Mine safety console</b><br>
-      Operators check alarms, watch the clip and call the driver. Every call is recorded and tied to its alarm.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/control.webp" alt="Mine control room"></a><br>
-      <b>Mine control room</b><br>
-      All haul trucks in the pit on one map, drawn for a dark room and a big screen.
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/idle.webp" alt="Mine idle map"></a><br>
-      <b>Mine idle map</b><br>
-      Shows where trucks wait with the engine on, zone by zone, on top of a drone photo of the pit.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/payload.webp" alt="Payload tablet"></a><br>
-      <b>Payload tablet</b><br>
-      Reads the load sensors in an excavator cab and syncs when the signal comes back.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/haul.webp" alt="Payload trips"></a><br>
-      <b>Payload trips</b><br>
-      Every haul on a timeline, with the average load the truck carried.
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/support.webp" alt="Support vehicle tracker"></a><br>
-      <b>Support vehicle tracker</b><br>
-      Live map and replay for the support vehicles of a mine, from both dashcam and GPS data.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/console.webp" alt="Dashcam console"></a><br>
-      <b>Dashcam console</b><br>
-      A custom front end for a video telematics server.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/harvest.webp" alt="Palm oil harvest map"></a><br>
-      <b>Palm oil harvest map</b><br>
-      Harvest blocks, crews and trucks on one map, with the profit of each block.
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/alarm.webp" alt="Alarm delivery"></a><br>
-      <b>Alarm delivery</b><br>
-      Sends confirmed safety alarms to the mine owner and retries until every row is stored.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/canbus.webp" alt="CAN bus decoder"></a><br>
-      <b>CAN bus decoder</b><br>
-      Reads engine data from trucks and heavy equipment. It supports J1939, DBC and OBD-II.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/trips.webp" alt="Trip and idle engine"></a><br>
-      <b>Trip and idle engine</b><br>
-      Turns raw GPS points into trips and idle time. It can run twice on the same data without making duplicates.
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/bridges.webp" alt="Data bridges"></a><br>
-      <b>Data bridges</b><br>
-      Small services that carry telemetry between trackers, databases and partner APIs.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/office.webp" alt="Office records"></a><br>
-      <b>Office records</b><br>
-      Letters, archive search and an asset list for a government office.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://ridzky-portfolio.vercel.app/#projects"><img src="assets/projects/wedding.webp" alt="Wedding invitation and photobooth"></a><br>
-      <b>Wedding invitation and photobooth</b><br>
-      I built the invitation for my own wedding, and a photobooth that printed photo strips for the guests.
-    </td>
-  </tr>
-</table>
+Code: [mcp-lab](https://github.com/ridzkyyy/mcp-lab) · [fleet-mcp](https://github.com/ridzkyyy/fleet-mcp)
 
-## What I work with
+## Technology I use
 
-| | |
+| Used for | Tools |
 | --- | --- |
-| **Backend** | Java and Spring Boot, Rust, Python, Go, TypeScript |
-| **Data** | PostgreSQL, Redis, ClickHouse, Kafka, MQTT |
-| **Frontend** | React, Next.js, three.js |
-| **Delivery** | Docker, GitHub Actions, Jenkins, Grafana, Playwright |
+| Languages | TypeScript, Java, Python, Rust, Go, Kotlin |
+| Servers and data | Spring Boot, PostgreSQL, Redis, ClickHouse, Kafka, MQTT |
+| Screens | React, Next.js, React Native, three.js, MapLibre |
+| AI | PyTorch, ONNX, MediaPipe, YOLO, MCP |
+| Testing and release | Playwright, Docker, GitHub Actions, Grafana |
 
-Trucks giving you trouble? [Tell me what breaks](mailto:ridzkyguntur12@gmail.com).
+Is there something you want built? [Tell me about it](https://ridzky-portfolio.vercel.app/#contact).
