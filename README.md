@@ -6,7 +6,7 @@ I am a technical project manager in Jakarta, and I write code too. I meet the cl
 
 I also train the AI models that check drowsiness alarms from cab cameras. [See what each version did better](https://ridzky-portfolio.vercel.app/#ai).
 
-**[Portfolio](https://ridzky-portfolio.vercel.app)** · [LinkedIn](https://id.linkedin.com/in/ridzky-guntur-nuriawan-10346a1bb) · [Email](mailto:ridzkyguntur12@gmail.com)
+**[Portfolio](https://ridzky-portfolio.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/ridzky-guntur-nuriawan) · [Email](mailto:ridzkyguntur12@gmail.com)
 
 ## Projects I have worked on
 
